@@ -521,32 +521,6 @@
       "borderColor": "#FF293343"
     },
     {
-      "groupId": "gl",
-      "id": "color-66",
-      "imageURL": "",
-      "isEnabled": true,
-      "name": "LATINO",
-      "pattern": "(?i)\\b(?:latino(?:americano)?|latam|es-419|latin (?:american )?spanish|spanish latin|lat)\\b",
-      "tagColor": "#FFFFCB59",
-      "tagStyle": "filled",
-      "textColor": "#FF101010",
-      "type": "filter",
-      "borderColor": "#FFFFCB59"
-    },
-    {
-      "groupId": "gl",
-      "id": "color-67",
-      "imageURL": "",
-      "isEnabled": true,
-      "name": "ESP ?",
-      "pattern": "(?is)^(?!.*(?:🇪🇸|🇲🇽|\\b(?:castellano|latino|latam|latin|es|cast)\\b)).*\\b(?:spanish|español|spa|esp)\\b",
-      "tagColor": "#FF293343",
-      "tagStyle": "filled",
-      "textColor": "#FFFFFFFF",
-      "type": "filter",
-      "borderColor": "#FF293343"
-    },
-    {
       "groupId": "gv",
       "id": "color-20",
       "imageURL": "",
