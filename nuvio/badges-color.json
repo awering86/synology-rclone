@@ -3,7 +3,7 @@
     {
       "groupId": "gq",
       "id": "color-11",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-11.svg",
       "isEnabled": true,
       "name": "Remux",
       "pattern": "(?i)\\b(?:bd|uhd)?remux\\b",
@@ -16,7 +16,7 @@
     {
       "groupId": "gq",
       "id": "color-12",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-12.svg",
       "isEnabled": true,
       "name": "BluRay",
       "pattern": "(?i)\\b(?:blu[ ._-]?ray|b[dr]rip|bdmv|bd50|bd25)\\b",
@@ -29,7 +29,7 @@
     {
       "groupId": "gq",
       "id": "color-13",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-13.svg",
       "isEnabled": true,
       "name": "WEB-DL",
       "pattern": "(?i)\\b(?:web[-_. ]?dl|webdl|web(?![-_. ]?rip)\\b)",
@@ -42,7 +42,7 @@
     {
       "groupId": "gq",
       "id": "color-14",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-14.svg",
       "isEnabled": true,
       "name": "WebRip",
       "pattern": "(?i)^(?=.*\\brip\\b|.*\\bweb[-_. ]?rip\\b|.*\\bhd[-_. ]?rip\\b)(?!.*\\b(?:bd|br)[-_. ]?rip\\b)(?!.*\\bdvd[-_. ]?rip\\b)(?!.*\\b(?:hd[-_. ]?)?tc[-_. ]?rip\\b)(?!.*\\b(?:hd[-_. ]?)?ts[-_. ]?rip\\b)(?!.*\\b(?:hd[-_. ]?)?cam[-_. ]?rip\\b)(?!.*\\btc\\b)(?!.*\\btelecine\\b)(?!.*\\bhdtc\\b)(?!.*\\bts\\b)(?!.*\\btelesync\\b)(?!.*\\bhdts\\b)",
@@ -55,7 +55,7 @@
     {
       "groupId": "gq",
       "id": "color-15",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-15.svg",
       "isEnabled": true,
       "name": "HDTV",
       "pattern": "(?i)\\b(?:hdtv|pdtv|sdtv|dsr)\\b",
@@ -68,7 +68,7 @@
     {
       "groupId": "gq",
       "id": "color-16",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-16.svg",
       "isEnabled": true,
       "name": "DVDScr",
       "pattern": "(?i)\\bdvd[\\s._-]?scr(?:eener)?\\b",
@@ -81,7 +81,7 @@
     {
       "groupId": "gq",
       "id": "color-17",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-17.svg",
       "isEnabled": true,
       "name": "DVDRip",
       "pattern": "(?i)^(?=.*\\bdvd[\\s._-]?rip\\b)(?!.*\\bdvd[\\s._-]?scr)",
@@ -94,7 +94,7 @@
     {
       "groupId": "gq",
       "id": "color-18",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-18.svg",
       "isEnabled": true,
       "name": "CAM",
       "pattern": "(?i)^(?=.*(?:\\b(?:hd[-_. ]?)?cam(?:[-_. ]?rip)?\\b|\\b(?:hd[-_. ]?)?ts(?:[-_. ]?rip)?\\b|\\btelesync\\b|\\bp(?:re[\\s._-]?)?dvd(?:rip)?\\b|\\b(?:hd[-_. ]?)?tc(?:[-_. ]?rip)?\\b|\\btelecine\\b|(?<!dvd)(?<!dvd[._-])\\bscr(?:eener)?\\b))(?!.*\\bdvd[\\s._-]?scr)",
@@ -107,7 +107,7 @@
     {
       "groupId": "gq",
       "id": "color-19",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-19.svg",
       "isEnabled": true,
       "name": "R5",
       "pattern": "(?i)\\br5\\b",
@@ -120,7 +120,7 @@
     {
       "groupId": "gr",
       "id": "color-4",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-4.svg",
       "isEnabled": true,
       "name": "4K",
       "pattern": "(?i)\\b(?:2160[pi]?|4k)\\b",
@@ -133,7 +133,7 @@
     {
       "groupId": "gr",
       "id": "color-5",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-5.svg",
       "isEnabled": true,
       "name": "FHD",
       "pattern": "(?i)\\b1080[pi]?\\b",
@@ -146,7 +146,7 @@
     {
       "groupId": "gr",
       "id": "color-6",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-6.svg",
       "isEnabled": true,
       "name": "HD",
       "pattern": "(?i)\\b720[pi]?\\b",
@@ -159,7 +159,7 @@
     {
       "groupId": "gr",
       "id": "color-7",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-7.svg",
       "isEnabled": true,
       "name": "576p",
       "pattern": "(?i)\\b576[pi]?\\b",
@@ -172,7 +172,7 @@
     {
       "groupId": "gr",
       "id": "color-8",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-8.svg",
       "isEnabled": true,
       "name": "480p",
       "pattern": "(?i)\\b480[pi]?\\b",
@@ -185,7 +185,7 @@
     {
       "groupId": "gr",
       "id": "color-9",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-9.svg",
       "isEnabled": true,
       "name": "360p",
       "pattern": "(?i)\\b360[pi]?\\b",
@@ -198,7 +198,7 @@
     {
       "groupId": "gr",
       "id": "color-10",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-10.svg",
       "isEnabled": true,
       "name": "240p",
       "pattern": "(?i)\\b240[pi]?\\b",
@@ -211,7 +211,7 @@
     {
       "groupId": "ga",
       "id": "color-33",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-33.svg",
       "isEnabled": true,
       "name": "TrueHD",
       "pattern": "(?i)\\btrue[ ._-]?hd\\b",
@@ -224,7 +224,7 @@
     {
       "groupId": "ga",
       "id": "color-34",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-34.svg",
       "isEnabled": true,
       "name": "Atmos",
       "pattern": "(?i)\\batmos\\b",
@@ -237,7 +237,7 @@
     {
       "groupId": "ga",
       "id": "color-35",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-35.svg",
       "isEnabled": true,
       "name": "DTS:X",
       "pattern": "(?i)\\bdts[-_.: ]?x\\b",
@@ -250,7 +250,7 @@
     {
       "groupId": "ga",
       "id": "color-36",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-36.svg",
       "isEnabled": true,
       "name": "DTS-HD MA",
       "pattern": "(?i)^(?=.*\\bdts[-_. ]?(?:hd[-_. ]?)?ma\\b)(?!.*\\bdts[-_.: ]?x\\b)",
@@ -263,7 +263,7 @@
     {
       "groupId": "ga",
       "id": "color-37",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-37.svg",
       "isEnabled": true,
       "name": "DTS-HD",
       "pattern": "(?i)^(?=.*\\bdts[-_. ]?hd\\b)(?!.*\\bdts[-_. ]?(?:hd[-_. ]?)?ma\\b)(?!.*\\bdts[-_.: ]?x\\b)",
@@ -276,7 +276,7 @@
     {
       "groupId": "ga",
       "id": "color-38",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-38.svg",
       "isEnabled": true,
       "name": "DTS",
       "pattern": "(?i)^(?=.*\\bDTS\\b)(?!.*\\bdts[-_. ]?(?:hd|ma|xll|x)\\b)",
@@ -289,7 +289,7 @@
     {
       "groupId": "ga",
       "id": "color-39",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-39.svg",
       "isEnabled": true,
       "name": "DD+",
       "pattern": "(?i)\\b(?:dd\\+|ddp|e-?ac-?3|dolby digital plus)",
@@ -302,7 +302,7 @@
     {
       "groupId": "ga",
       "id": "color-40",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-40.svg",
       "isEnabled": true,
       "name": "Dolby Digital",
       "pattern": "(?i)\\b(?:dd(?![+p])|ac-?3|dolby digital(?! plus|\\+))\\b",
@@ -315,7 +315,7 @@
     {
       "groupId": "gc",
       "id": "color-41",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-41.svg",
       "isEnabled": true,
       "name": "7.1",
       "pattern": "(?i)(?:^|[^0-9])7\\.1(?![0-9]|[ ]?(?:gb|mb|gib|mib))",
@@ -328,7 +328,7 @@
     {
       "groupId": "gc",
       "id": "color-42",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-42.svg",
       "isEnabled": true,
       "name": "6.1",
       "pattern": "(?i)(?:^|[^0-9])6\\.1(?![0-9]|[ ]?(?:gb|mb|gib|mib))",
@@ -341,7 +341,7 @@
     {
       "groupId": "gc",
       "id": "color-43",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-43.svg",
       "isEnabled": true,
       "name": "5.1",
       "pattern": "(?i)(?:^|[^0-9])5\\.1(?![0-9]|[ ]?(?:gb|mb|gib|mib))",
@@ -354,7 +354,7 @@
     {
       "groupId": "gl",
       "id": "color-0",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-0.svg",
       "isEnabled": true,
       "name": "MULTI",
       "pattern": "(?i)\\b(?:multi(?:audio|lingual)?|dual(?:[ .-]?audio)?)\\b",
@@ -523,7 +523,7 @@
     {
       "groupId": "gl",
       "id": "country-unknown",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/country-unknown.svg",
       "isEnabled": true,
       "name": "🌐 ✕",
       "pattern": "\\A(?![\\s\\S]*?(?:(?ims)^(?!.*\\b(?:latino|latam|latin spanish|es-419)\\b(?!.*castellano)).*?(?:🇪🇸|\\b(?:castellano|castilian|es[-_.]es|spanish spain)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:ES|ᴇꜱ|ᴇs|CAST)(?=$|[\\s\\]/|,]))|🇪🇸|\\bcastellano\\b))(?![\\s\\S]*?(?:(?im)(?:🇲🇽|\\b(?:es[-_.]mx|mexicano)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:MX|ᴍx)(?=$|[\\s\\]/|,]))))(?![\\s\\S]*?(?:(?im)(?:🇦🇷|\\b(?:es[-_.]ar)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:AR|ᴀʀ)(?=$|[\\s\\]/|,]))))(?![\\s\\S]*?(?:(?ims)^(?!.*\\ben-us\\b).*?(?:🇬🇧|\\b(?:eng|english|inglés|en[-_.]gb)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:GB(?!\\s*[·\\d])|EN|ɢʙ)(?=$|[\\s\\]/|,]))|🇬🇧))(?![\\s\\S]*?(?:(?im)(?:🇺🇸|\\b(?:en[-_.]us)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:US|ᴜꜱ)(?=$|[\\s\\]/|,]))))(?![\\s\\S]*?(?:(?im)(?:🇮🇹|\\b(?:ita|italian[oa]?)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:IT|ɪᴛ)(?=$|[\\s\\]/|,]))))(?![\\s\\S]*?(?:(?im)(?:🇩🇪|\\b(?:ger|deu|german|deutsch)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:DE|ᴅᴇ)(?=$|[\\s\\]/|,]))))(?![\\s\\S]*?(?:(?im)(?:🇫🇷|\\b(?:fra|fre|french|francés)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:FR|ғʀ)(?=$|[\\s\\]/|,]))))(?![\\s\\S]*?(?:(?im)(?:🇵🇹|\\b(?:pt-pt)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:PT|ᴘᴛ)(?=$|[\\s\\]/|,]))))(?![\\s\\S]*?(?:(?im)(?:🇧🇷|\\b(?:pt-br|brazilian)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:BR|ʙʀ)(?=$|[\\s\\]/|,]))))(?![\\s\\S]*?(?:(?im)(?:🇯🇵|\\b(?:jpn|japanese)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:JP|JA|ᴊᴘ)(?=$|[\\s\\]/|,]))))(?![\\s\\S]*?(?:(?im)(?:🇰🇷|\\b(?:kor|korean)\\b|(?:^[ \\t]*|[\\[/|,⚐⚑][ \\t]*|[ \\t](?=(?:ES|ᴇꜱ|ᴇs|CAST)\\b))(?:KR|KO|ᴋʀ)(?=$|[\\s\\]/|,]))))[\\s\\S]+",
@@ -536,7 +536,7 @@
     {
       "groupId": "gv",
       "id": "color-20",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-20.svg",
       "isEnabled": true,
       "name": "SeaDex",
       "pattern": "(?i)\\b(?:seadex|best[\\s._-]?release|alt[\\s._-]?(?:best[\\s._-]?)?release)\\b|ᴀʟᴛ ʀᴇʟᴇᴀsᴇ|ʙᴇsᴛ ʀᴇʟᴇᴀsᴇ",
@@ -549,7 +549,7 @@
     {
       "groupId": "gv",
       "id": "color-21",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-21.svg",
       "isEnabled": true,
       "name": "DV",
       "pattern": "(?i)\\b(?:dv|dovi|dolby[ ._-]?vision)\\b",
@@ -562,7 +562,7 @@
     {
       "groupId": "gv",
       "id": "color-22",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-22.svg",
       "isEnabled": true,
       "name": "HDR10+",
       "pattern": "(?i)\\bhdr[ ._-]?10(?:\\+|plus)",
@@ -575,7 +575,7 @@
     {
       "groupId": "gv",
       "id": "color-23",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-23.svg",
       "isEnabled": true,
       "name": "HDR10",
       "pattern": "(?i)\\bhdr[ ._-]?10\\b(?!\\+|plus)",
@@ -588,7 +588,7 @@
     {
       "groupId": "gv",
       "id": "color-24",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-24.svg",
       "isEnabled": true,
       "name": "HDR",
       "pattern": "(?i)\\bhdr\\b(?![ ._-]?10)",
@@ -601,7 +601,7 @@
     {
       "groupId": "gv",
       "id": "color-25",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-25.svg",
       "isEnabled": true,
       "name": "SDR",
       "pattern": "(?i)\\bsdr\\b",
@@ -614,7 +614,7 @@
     {
       "groupId": "gv",
       "id": "color-26",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-26.svg",
       "isEnabled": true,
       "name": "IMAX Enhanced",
       "pattern": "(?i)\\bimax[\\s._-]?enhanced\\b",
@@ -627,7 +627,7 @@
     {
       "groupId": "gv",
       "id": "color-27",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-27.svg",
       "isEnabled": true,
       "name": "IMAX",
       "pattern": "(?i)^(?=.*\\bIMAX\\b)(?!.*enhanced)",
@@ -640,7 +640,7 @@
     {
       "groupId": "gv",
       "id": "color-28",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-28.svg",
       "isEnabled": true,
       "name": "10bit",
       "pattern": "(?i)\\b10[\\s._-]?bit\\b",
@@ -653,7 +653,7 @@
     {
       "groupId": "gco",
       "id": "color-29",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-29.svg",
       "isEnabled": true,
       "name": "HEVC",
       "pattern": "(?i)\\b(?:hevc|h[\\s._-]?265|x265)\\b",
@@ -666,7 +666,7 @@
     {
       "groupId": "gco",
       "id": "color-30",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-30.svg",
       "isEnabled": true,
       "name": "H.264",
       "pattern": "(?i)\\b(?:avc|h[\\s._-]?264|x264)\\b",
@@ -679,7 +679,7 @@
     {
       "groupId": "gco",
       "id": "color-31",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-31.svg",
       "isEnabled": true,
       "name": "AV1",
       "pattern": "(?i)\\bav1\\b",
@@ -692,7 +692,7 @@
     {
       "groupId": "gco",
       "id": "color-32",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-32.svg",
       "isEnabled": true,
       "name": "XviD",
       "pattern": "(?i)\\b(?:xvid|divx)\\b",
@@ -705,7 +705,7 @@
     {
       "groupId": "tb",
       "id": "color-1",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-1.svg",
       "isEnabled": true,
       "name": "TB+",
       "pattern": "(?i)(?:^|[^a-z0-9])(?:tb|torbox)\\s*\\+",
@@ -718,7 +718,7 @@
     {
       "groupId": "tb",
       "id": "color-2",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-2.svg",
       "isEnabled": true,
       "name": "TB DESCARGA",
       "pattern": "(?i)\\b(?:tb|torbox)\\s+download\\b",
@@ -731,7 +731,7 @@
     {
       "groupId": "tb",
       "id": "color-3",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-3.svg",
       "isEnabled": true,
       "name": "TorBox",
       "pattern": "(?i)\\btorbox\\b(?!\\s*(?:\\+|download))",
@@ -744,7 +744,7 @@
     {
       "groupId": "gs",
       "id": "color-44",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-44.svg",
       "isEnabled": true,
       "name": "NETFLIX",
       "pattern": "(?i)\\b(nflx|nf|netflix)\\b",
@@ -757,7 +757,7 @@
     {
       "groupId": "gs",
       "id": "color-45",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-45.svg",
       "isEnabled": true,
       "name": "PRIME VIDEO",
       "pattern": "(?i)\\b(amzn|amazon|prime)\\b",
@@ -770,7 +770,7 @@
     {
       "groupId": "gs",
       "id": "color-46",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-46.svg",
       "isEnabled": true,
       "name": "APPLE TV+",
       "pattern": "(?i)\\b(?:atvp|apple[ ._-]?tv)\\b",
@@ -783,7 +783,7 @@
     {
       "groupId": "gs",
       "id": "color-47",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-47.svg",
       "isEnabled": true,
       "name": "DISNEY+",
       "pattern": "(?i)\\b(dsnp|dsny|disney|disney\\+)\\b",
@@ -796,7 +796,7 @@
     {
       "groupId": "gs",
       "id": "color-48",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-48.svg",
       "isEnabled": true,
       "name": "MAX",
       "pattern": "(?i)\\b(?:hmax|hbo[ ._-]?max|hbo)\\b",
@@ -809,7 +809,7 @@
     {
       "groupId": "gs",
       "id": "color-49",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-49.svg",
       "isEnabled": true,
       "name": "HULU",
       "pattern": "(?i)\\bhulu\\b",
@@ -822,7 +822,7 @@
     {
       "groupId": "gs",
       "id": "color-50",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-50.svg",
       "isEnabled": true,
       "name": "PEACOCK",
       "pattern": "(?i)\\b(pcok|peac|peacock)\\b",
@@ -835,7 +835,7 @@
     {
       "groupId": "gs",
       "id": "color-51",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-51.svg",
       "isEnabled": true,
       "name": "PARAMOUNT+",
       "pattern": "(?i)\\b(pmtp|pamp|paramount)\\b",
@@ -848,7 +848,7 @@
     {
       "groupId": "gs",
       "id": "color-52",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-52.svg",
       "isEnabled": true,
       "name": "CRAVE",
       "pattern": "(?i)\\bcrave\\b",
@@ -861,7 +861,7 @@
     {
       "groupId": "gs",
       "id": "color-53",
-      "imageURL": "",
+      "imageURL": "https://raw.githubusercontent.com/awering86/synology-rclone/main/nuvio/color/color-53.svg",
       "isEnabled": true,
       "name": "CRUNCHY ROLL",
       "pattern": "(?i)\\b(?:crunchyroll|crunch)\\b",
